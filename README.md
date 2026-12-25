@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="center">Ziyad Fouda<br>LLM Engineer | Computer Engineering Graduate</h2>
+<h2 data-importer="text" align="center">Ziyad Fouda<br>AI & Software Engineer | Computer Engineering Graduate</h2>
 
 ###
 
